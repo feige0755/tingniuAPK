@@ -1,11 +1,10 @@
-安装包被切成 TingNiu.apk.001、TingNiu.apk.002……每卷 8MB，最后一卷可能更小。
-这是按顺序拼接的文件，不是压缩包。
+本仓库存放完整安装包 TingNiu.apk（与密匣统一为整包发布，不再切分卷）。
 
-手动下载全部分卷后，可以：
-- 双击 还原apk.bat，得到 TingNiu.apk，并优先按 TingNiu.apk.sha256 校验（没有时退回 .sha1）。
-- 用 7-Zip：文件 → 合并文件，选中 TingNiu.apk.001。
-- 用 WinRAR 或 Bandizip：直接打开 TingNiu.apk.001，再解压或合并。
+下载 TingNiu.apk 后，把 TingNiu.apk.sha256 里的值和下面结果对照：
+- Windows：在 PowerShell 中执行 Get-FileHash -Algorithm SHA256 TingNiu.apk
+- macOS / Linux：shasum -a 256 TingNiu.apk
 
-Linux 下在分卷所在目录执行：
-cat TingNiu.apk.0?? > TingNiu.apk
-然后把 TingNiu.apk.sha256 里的值和 sha256sum TingNiu.apk 的结果对照。
+没有 TingNiu.apk.sha256 时，可改用 TingNiu.apk.sha1 做同样对照。
+
+version.json 同时带 apk / sources（整包直链）与 parts（兼容旧版客户端按单分卷下载整包），
+一份清单新老客户端都能读。
