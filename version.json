@@ -2,9 +2,7 @@
     "versionCode": 29,
     "versionName": "0.1.21",
     "sha256": "902fc63a16e285e3b2c147089983ec0ae8b70f257822b5f1619fbdba1f65a9a5",
-    "sources": {
-        "gitcode": "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/f8ad5d452cac04febd46d6dbed1cf75a4bf3c854/TingNiu.apk"
-    },
+    "apk": "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/f8ad5d452cac04febd46d6dbed1cf75a4bf3c854/TingNiu.apk",
     "updateLog": "0.1.21：设置页「持仓组始终播报」新增「价格 / 振幅」选择，可选播报现价、涨跌幅或两者。",
     "forceUpdate": false
 }

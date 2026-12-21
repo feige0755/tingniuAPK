@@ -4,4 +4,4 @@
 - Windows：在 PowerShell 中执行 Get-FileHash -Algorithm SHA256 TingNiu.apk
 - macOS / Linux：shasum -a 256 TingNiu.apk
 
-version.json 只有一份新格式清单：apk / sources 为整包直链，校验只用 sha256。
+version.json 只有一份新格式清单：apk 直接是 GitCode 整包直链，不再有 sources 字段，校验只用 sha256。
