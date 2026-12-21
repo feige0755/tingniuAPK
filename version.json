@@ -1,8 +1,8 @@
 {
-    "versionCode": 28,
+    "versionCode": 29,
     "versionName": "0.1.21",
-    "sha1": "f88e4f8088a76333eb7a17cd532b8f5b06c1752f",
-    "sha256": "a337cadb47695f5a83d22bc2bad8c35ea81c285a94ca864f352b7724da49cbc2",
+    "sha1": "36fd74d0d0db0b7259616570069d3c7896920668",
+    "sha256": "902fc63a16e285e3b2c147089983ec0ae8b70f257822b5f1619fbdba1f65a9a5",
     "apk": "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk",
     "parts": [
         "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk"
@@ -10,14 +10,14 @@
     "partBytes": 0,
     "sources": {
         "gitee": "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk",
-        "gitcode": "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/031005d0a7f6fb689f212cf0b788488b92b8e3b6/TingNiu.apk"
+        "gitcode": "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/f8ad5d452cac04febd46d6dbed1cf75a4bf3c854/TingNiu.apk"
     },
     "sourceParts": {
         "gitee": [
             "https://gitee.com/feige0755/stock-speaker-apkrelease-for-update/raw/master/TingNiu.apk"
         ],
         "gitcode": [
-            "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/031005d0a7f6fb689f212cf0b788488b92b8e3b6/TingNiu.apk"
+            "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/f8ad5d452cac04febd46d6dbed1cf75a4bf3c854/TingNiu.apk"
         ]
     },
     "updateLog": "0.1.21：设置页「持仓组始终播报」新增「价格 / 振幅」选择，可选播报现价、涨跌幅或两者。",
