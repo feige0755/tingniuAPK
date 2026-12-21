@@ -1,10 +1,7 @@
-本仓库存放完整安装包 TingNiu.apk（与密匣统一为整包发布，不再切分卷）。
+本仓库存放完整安装包 TingNiu.apk（整包发布，不再切分卷）。
 
 下载 TingNiu.apk 后，把 TingNiu.apk.sha256 里的值和下面结果对照：
 - Windows：在 PowerShell 中执行 Get-FileHash -Algorithm SHA256 TingNiu.apk
 - macOS / Linux：shasum -a 256 TingNiu.apk
 
-没有 TingNiu.apk.sha256 时，可改用 TingNiu.apk.sha1 做同样对照。
-
-version.json 同时带 apk / sources（整包直链）与 parts（兼容旧版客户端按单分卷下载整包），
-一份清单新老客户端都能读。
+version.json 只有一份新格式清单：apk / sources 为整包直链，校验只用 sha256。
