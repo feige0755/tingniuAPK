@@ -1,8 +1,8 @@
 {
-    "versionCode": 32,
+    "versionCode": 33,
     "versionName": "0.1.22",
-    "sha256": "a1452eb77edc9a69ad1afe04dbaa3566f51c454352ddd10c1299001be58bf4e8",
-    "apk": "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/13fe7121e39f5dbc1050e5bd7a1a674824c28cf7/TingNiu.apk",
+    "sha256": "a8ab8312901015448567830e59338dddebb9c5929a4e1017887d538dfcfadbc0",
+    "apk": "https://raw.gitcode.com/weixin_45891108/stockSpeakerAPKReleaseForUpdate/blobs/6210fb70e44ccdbd198549f57ba95edaac1c0db0/TingNiu.apk",
     "updateLog": "0.1.22：设置页「大额成交播报」「振幅较大播报」新增「仅当前」小字开关，选中后非当前分组自选股触发也播报；港股股价按三位小数显示与播报。\n0.1.21：设置页「持仓组始终播报」新增「价格 / 振幅」选择，可选播报现价、涨跌幅或两者。",
     "forceUpdate": false
 }
